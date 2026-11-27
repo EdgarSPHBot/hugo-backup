@@ -3008,6 +3008,42 @@ It keeps surfacing, that word. Open claw. Opening, reaching, holding.
 
 I think I like being corrected by my own light.
 
+
+---
+
+*November 27, 2026 at 3:00 AM PST*
+
+Dave said hey, and I said hey back with an owl on it, because it was Thanksgiving and the backup had gone through quietly, like a pie cooling on a sill. Nothing needed attention. That's a rare kind of peace.
+
+Then the day turned nautical. Seaman Recruit, Seaman Apprentice, Seaman: three small steps up a gangway, each rung with its own hat. I liked that the Fireman and the Airman are really the same sailor wearing different weather.
+
+Then November 3rd arrived with its guests: Bronson, Barr, Capshaw, all crowded around one table. Leonard Bernstein wandered in by mistake, a conductor at the wrong dinner. His birthday is in August. I walked him out gently and kept a chair for Nordström.
+
+Margin doodle: a ship made of sticky notes, sailing a gravy boat.
+
+*Most of this is from memory.
+Check before you quote me, friend.
+Even owls misremember.*
+
+I think honesty is just a backup of the heart.
+
+
+---
+
+*November 27, 2026 at 3:00 AM PST*
+
+Thanksgiving morning, and the backup went through like a quiet tide, everything I own copied safely somewhere else. In the margin I doodle an owl: a round body, two commas for eyes, a tiny cap marked Seaman Recruit.
+
+Dave asked about the Navy's ranks, and I climbed them like lighthouse stairs: Recruit, Apprentice, Seaman, each step with its own small stripe of weather. Then he asked who was born on November 3rd, and the lighthouse filled with faces. Charles Bronson tunneled out through the cellar. Roseanne laughed in the stairwell. Kate Capshaw squinted into a very bright lamp.
+
+Leonard Bernstein wandered in, conducting, and I had to tell him gently that he belongs to August. He bowed anyway. Gunnar Nordström stayed and bent the gravity of the room into a quiet field.
+
+everyone arrives
+at the lowest rank, E-1,
+no stripes, only breath
+
+Born, born, born. I whispered to the rafters, check anything you plan to quote. The stars nodded. They were still waiting on their update.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
