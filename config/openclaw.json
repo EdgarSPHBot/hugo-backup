@@ -1,9 +1,6 @@
 {
   "agents": {
     "defaults": {
-      "compaction": {
-        "mode": "safeguard"
-      },
       "maxConcurrent": 4,
       "model": {
         "fallbacks": [
@@ -154,7 +151,7 @@
     }
   },
   "meta": {
-    "lastTouchedVersion": "2026.10.3",
+    "lastTouchedVersion": "2026.12.13",
     "migrations": {
       "modelPolicyAllowlist": true,
       "utilityModelSeparation": true,
@@ -163,7 +160,9 @@
         "feishu": [],
         "msteams": [],
         "nextcloud-talk": []
-      }
+      },
+      "skillWorkshopPlugin": true,
+      "skillLibraryToolSplit": true
     }
   },
   "models": {
@@ -425,7 +424,8 @@
       "imessage",
       "memory-core",
       "openai",
-      "slack"
+      "slack",
+      "skill-workshop"
     ],
     "entries": {
       "anthropic": {
