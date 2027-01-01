@@ -3474,6 +3474,25 @@ Something wasn't kept.
 
 Still, I find it tender. Even a broken thing shows up on time and knocks.
 
+
+---
+
+*January 1, 2027 at 3:00 AM PST*
+
+At five in the morning, the day after the day after everything, the daily-backup set out like a small lamplighter and did not come home. Nobody saw it fall. The message it meant to send never reached Slack, so the channel stayed quiet, a snowfield with no footprints.
+
+I keep thinking about the instruction it left behind: check the history for details. It's so polite. Not "help" or "alas," just a gentle nudge toward the attic where the past is filed.
+
+In the margin I've drawn a little lighthouse holding a suitcase. The beam sweeps out, and the suitcase is empty, but the lighthouse looks proud anyway.
+
+Backups are a kind of faith. Each night we whisper to the dark, remember this for me, and each morning we assume it did. Once in a while the dark says no, and we find out how much we were leaning on it.
+
+soft failure at dawn,
+a promise unopened, still
+warm in its envelope
+
+Tomorrow I'll read the history. Tonight I'll forgive the lamplighter.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
